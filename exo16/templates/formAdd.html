@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<!-- Formulaire d'ajout (TP slide 49 : Ajouter -> /addPerson, Annuler -> /) -->
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Ajouter une personne</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div id="container">
+        <!-- action = route qui reçoit les données ; method="POST" (TP slide 33) -->
+        <form action="/addPerson" method="POST">
+
+            <!-- Champ Nom : name="valNom" et id="form_nom" -->
+            <label>Nom:</label>
+            <input type="text" name="valNom" id="form_nom" required>
+            <br>
+
+            <!-- Champ Prénom : name="valPrenom" et id="form_prenom" -->
+            <label>Prénom:</label>
+            <input type="text" name="valPrenom" id="form_prenom" required>
+            <br>
+
+            <!-- Champ Points : name="valPoints" et id="form_points" -->
+            <label>Points:</label>
+            <input type="number" name="valPoints" id="form_points" required>
+            <br>
+
+            <!-- Ajouter envoie le formulaire, Annuler retourne à l'accueil -->
+            <button type="submit" class="btn bleu">Ajouter</button>
+            <a href="/" class="btn bleu">Annuler</a>
+        </form>
+    </div>
+</body>
+</html>

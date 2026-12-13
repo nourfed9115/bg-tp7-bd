@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <!-- Titre affiché dans l'onglet du navigateur -->
+    <meta charset="UTF-8">
+    <title>Mettre à jour une personne</title>
+</head>
+<body>
+    <h1>Mettre à jour une personne</h1>
+
+    <!-- Formulaire (TP slide 36) : les données sont envoyées en POST à la route /updatePerson -->
+    <form action="/updatePerson" method="POST">
+
+        <!-- Champ id : name="valId" et id="form_id" -->
+        <!-- C'est l'identifiant de la personne à modifier -->
+        <label for="form_id">id :</label>
+        <input type="text" name="valId" id="form_id"><br><br>
+
+        <!-- Champ Nom : name="valNom" et id="form_nom" -->
+        <label for="form_nom">Nom :</label>
+        <input type="text" name="valNom" id="form_nom"><br><br>
+
+        <!-- Champ Prénom : name="valPrenom" et id="form_prenom" -->
+        <label for="form_prenom">Prénom :</label>
+        <input type="text" name="valPrenom" id="form_prenom"><br><br>
+
+        <!-- Champ Points : name="valPoints" et id="form_points" -->
+        <label for="form_points">Points :</label>
+        <input type="text" name="valPoints" id="form_points"><br><br>
+
+        <!-- Bouton d'envoi du formulaire (libellé "Edit" comme sur le slide 36) -->
+        <input type="submit" value="Edit">
+    </form>
+</body>
+</html>

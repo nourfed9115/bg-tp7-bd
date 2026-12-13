@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <!-- Encodage des caractères (accents) et titre de l'onglet -->
+        <meta charset="UTF-8">
+        <title>Liste des personnes</title>
+    </head>
+    <body>
+        <h1>Result:</h1>
+
+        <!-- Tableau avec bordure (TP slide 45) -->
+        <table border=1>
+
+            <!-- Boucle Jinja2 (cours slide 104) : une itération par personne renvoyée par la requête -->
+            {% for row in data %}
+            <tr>
+                <!-- row est un tuple : row[0] = id, row[1] = nom, row[2] = prenom, row[3] = points -->
+                <td>{{ row[0] }}</td>
+                <td>{{ row[1] }}</td>
+                <td>{{ row[2] }}</td>
+                <td>{{ row[3] }}</td>
+            </tr>
+            {% endfor %}
+
+        </table>
+    </body>
+</html>

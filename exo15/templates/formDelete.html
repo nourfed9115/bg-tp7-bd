@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <!-- Titre affiché dans l'onglet du navigateur -->
+    <meta charset="UTF-8">
+    <title>Supprimer une personne</title>
+</head>
+<body>
+    <h1>Supprimer une personne</h1>
+
+    <!-- Formulaire (TP slide 40) : les données sont envoyées en POST à la route /deletePerson -->
+    <form action="/deletePerson" method="POST">
+
+        <!-- Champ id : name="valId" et id="form_id" -->
+        <!-- C'est l'identifiant de la personne à supprimer -->
+        <label for="form_id">id :</label>
+        <input type="text" name="valId" id="form_id"><br><br>
+
+        <!-- Bouton d'envoi du formulaire (libellé "Supprimer" comme sur le slide 40) -->
+        <input type="submit" value="Supprimer">
+    </form>
+</body>
+</html>

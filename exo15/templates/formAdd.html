@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <!-- Titre affiché dans l'onglet du navigateur -->
+    <meta charset="UTF-8">
+    <title>Ajouter une personne</title>
+</head>
+<body>
+    <h1>Ajouter une personne</h1>
+
+    <!-- Formulaire (TP slide 32) : les données sont envoyées en POST à la route /addPerson -->
+    <form action="/addPerson" method="POST">
+
+        <!-- Champ Nom : name="valNom" et id="form_nom" -->
+        <label for="form_nom">Nom :</label>
+        <input type="text" name="valNom" id="form_nom"><br><br>
+
+        <!-- Champ Prénom : name="valPrenom" et id="form_prenom" -->
+        <label for="form_prenom">Prénom :</label>
+        <input type="text" name="valPrenom" id="form_prenom"><br><br>
+
+        <!-- Champ Points : name="valPoints" et id="form_points" -->
+        <label for="form_points">Points :</label>
+        <input type="text" name="valPoints" id="form_points"><br><br>
+
+        <!-- Bouton d'envoi du formulaire -->
+        <input type="submit" value="Insérer">
+    </form>
+</body>
+</html>

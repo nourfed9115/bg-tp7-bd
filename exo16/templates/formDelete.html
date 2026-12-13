@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<!-- Formulaire de suppression (TP slide 40 : champ valId uniquement) -->
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Supprimer une personne</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div id="container">
+        <!-- Formulaire en POST vers /deletePerson (TP slide 41) -->
+        <form action="/deletePerson" method="POST">
+
+            <!-- Champ id : name="valId" et id="form_id" -->
+            <label>ID:</label>
+            <input type="number" name="valId" id="form_id" min="1" required>
+            <br>
+
+            <!-- Supprimer envoie le formulaire, Annuler retourne à l'accueil -->
+            <button type="submit" class="btn bleu">Supprimer</button>
+            <a href="/" class="btn bleu">Annuler</a>
+        </form>
+    </div>
+</body>
+</html>

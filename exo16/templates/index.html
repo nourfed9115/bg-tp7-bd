@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TP6 - Gestion des personnes</title>
+
+    <!-- Lien vers la feuille CSS externe -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <!-- Conteneur principal du tableau -->
+    <div id="table_container">
+
+        <!-- Tableau des personnes -->
+        <table id="persons_table">
+
+            <!-- En-tête du tableau -->
+            <thead>
+                <tr>
+                    <th>N°</th>
+                    <th>Nom</th>
+                    <th>Prénom</th>
+                    <th>Points</th>
+                </tr>
+            </thead>
+
+            <!-- Corps du tableau rempli avec Jinja2 (cours slide 104) -->
+            <tbody>
+                <!-- Boucle for pour parcourir la liste persons -->
+                {% for p in persons %}
+                <tr>
+                    <!-- On affiche l'id réel de la base (utile pour modifier et supprimer) -->
+                    <td>{{ p["id"] }}</td>
+                    <td>{{ p["nom"] }}</td>
+                    <td>{{ p["prenom"] }}</td>
+                    <td>{{ p["points"] }}</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+
+        </table>
+
+        <!-- Résumé du tableau -->
+        <div id="container_summary">
+            <p id="p1">{{ lignes }} ligne(s)</p>
+            <p id="p2"></p>
+            <p id="p3">Totale point(s)= {{ points }}</p>
+        </div>
+
+        <!-- Boutons des différentes opérations -->
+        <div id="container_btn">
+
+            <!-- Bouton Console Tableau : doré -->
+            <a href="/dataJson" class="btn-consol">Console Tableau</a>
+
+            <!-- Bouton Supprimer : rouge -->
+            <a href="/formDelete" class="btn-del">Supprimer</a>
+
+            <!-- Bouton Modifier : noir -->
+            <a href="/formUpdate" class="btn-modif">Modifier</a>
+
+            <!-- Bouton Ajouter : vert -->
+            <a href="/formAdd" class="btn-add">Ajouter</a>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

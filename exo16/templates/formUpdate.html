@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<!-- Formulaire de modification (TP slide 36 : valId, valNom, valPrenom, valPoints) -->
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Modifier une personne</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div id="container">
+        <!-- Formulaire en POST vers /updatePerson (TP slide 36 et schéma slide 49) -->
+        <form action="/updatePerson" method="POST">
+
+            <!-- Champ id : name="valId" et id="form_id" -->
+            <label>id:</label>
+            <input type="number" name="valId" id="form_id" min="1" required>
+            <br>
+
+            <!-- Champ Nom : name="valNom" et id="form_nom" -->
+            <label>Nom:</label>
+            <input type="text" name="valNom" id="form_nom" required>
+            <br>
+
+            <!-- Champ Prénom : name="valPrenom" et id="form_prenom" -->
+            <label>Prénom:</label>
+            <input type="text" name="valPrenom" id="form_prenom" required>
+            <br>
+
+            <!-- Champ Points : name="valPoints" et id="form_points" -->
+            <label>Points:</label>
+            <input type="number" name="valPoints" id="form_points" required>
+            <br>
+
+            <!-- Modifier envoie le formulaire, Annuler retourne à l'accueil -->
+            <button type="submit" class="btn bleu">Modifier</button>
+            <a href="/" class="btn bleu">Annuler</a>
+        </form>
+    </div>
+</body>
+</html>
